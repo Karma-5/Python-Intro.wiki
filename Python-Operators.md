@@ -1,9 +1,9 @@
-(addition) +
-(subtraction) - 
-(multiplication) *
-(division) / 
-(power) **
-(remainder) %
+* (addition) +
+* (subtraction) - 
+* (multiplication) *
+* (division) / 
+* (power) **
+* (remainder) %
 
 Operate Precedence:
 1. Parentheses
