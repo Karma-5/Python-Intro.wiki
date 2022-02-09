@@ -1,34 +1,34 @@
-False
-class
-if
-def
-del
-elif
-else
-except
-assert
-break
-as
-and
-True
-None
-return
-for
-from 
-global
-try
-import
-in
-is
-lambda
-while
-not
-or
-pass
-raise
-finally 
-continue
-nonlocal
-with
-yield
-print
+* False 
+* class
+* if
+* def
+* del
+* elif
+* else
+* except
+* assert
+* break
+* as
+* and
+* True
+* None
+* return
+* for
+* from 
+* global
+* try
+* import
+* in
+* is
+* lambda
+* while
+* not
+* or
+* pass
+* raise
+* finally 
+* continue
+* nonlocal
+* with
+* yield
+* print
